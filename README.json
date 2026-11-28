@@ -361,7 +361,7 @@
                 "open_issues": 0,
                 "owner": "nicktoumpelis",
                 "repo": "HiBeacons",
-                "stars": 1148,
+                "stars": 1147,
                 "topics": [
                   "apple-watch",
                   "beacon-region",
@@ -1091,7 +1091,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T16:34:47.814Z",
+    "last_updated": "2026-11-28T15:26:55.047Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Bluetooth beacon software and tools.",
