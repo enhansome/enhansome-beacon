@@ -596,8 +596,8 @@
                 "id": 22342877,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-21T22:33:50Z",
-                "open_issues": 160,
+                "last_commit": "2026-11-29T00:43:04Z",
+                "open_issues": 159,
                 "owner": "AltBeacon",
                 "repo": "android-beacon-library",
                 "stars": 2914,
@@ -1091,7 +1091,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:26:55.047Z",
+    "last_updated": "2026-11-29T15:28:37.445Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Bluetooth beacon software and tools.",
