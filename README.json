@@ -19,7 +19,7 @@
             "open_issues": 81,
             "owner": "google",
             "repo": "eddystone",
-            "stars": 3083,
+            "stars": 3079,
             "topics": []
           },
           "first_seen": "2026-08-28T18:38:41.921Z"
@@ -40,7 +40,7 @@
             "open_issues": 81,
             "owner": "google",
             "repo": "eddystone",
-            "stars": 3083,
+            "stars": 3079,
             "topics": []
           },
           "first_seen": "2026-08-28T18:38:41.921Z"
@@ -61,7 +61,7 @@
             "open_issues": 81,
             "owner": "google",
             "repo": "eddystone",
-            "stars": 3083,
+            "stars": 3079,
             "topics": []
           },
           "first_seen": "2026-08-28T18:38:41.921Z"
@@ -108,7 +108,7 @@
                 "open_issues": 81,
                 "owner": "google",
                 "repo": "eddystone",
-                "stars": 3083,
+                "stars": 3079,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:38:41.921Z"
@@ -129,7 +129,7 @@
                 "open_issues": 81,
                 "owner": "google",
                 "repo": "eddystone",
-                "stars": 3083,
+                "stars": 3079,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:38:41.921Z"
@@ -150,7 +150,7 @@
                 "open_issues": 81,
                 "owner": "google",
                 "repo": "eddystone",
-                "stars": 3083,
+                "stars": 3079,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:38:41.921Z"
@@ -179,7 +179,7 @@
             "open_issues": 93,
             "owner": "google",
             "repo": "physical-web",
-            "stars": 5954,
+            "stars": 5950,
             "topics": []
           },
           "first_seen": "2026-08-28T18:38:41.921Z"
@@ -200,7 +200,7 @@
             "open_issues": 93,
             "owner": "google",
             "repo": "physical-web",
-            "stars": 5954,
+            "stars": 5950,
             "topics": []
           },
           "first_seen": "2026-08-28T18:38:41.921Z"
@@ -305,7 +305,7 @@
                 "open_issues": 81,
                 "owner": "google",
                 "repo": "eddystone",
-                "stars": 3083,
+                "stars": 3079,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:38:41.921Z"
@@ -326,7 +326,7 @@
                 "open_issues": 56,
                 "owner": "Polidea",
                 "repo": "RxBluetoothKit",
-                "stars": 1434,
+                "stars": 1433,
                 "topics": [
                   "ble",
                   "bluetooth",
@@ -515,7 +515,7 @@
             "open_issues": 81,
             "owner": "google",
             "repo": "eddystone",
-            "stars": 3083,
+            "stars": 3079,
             "topics": []
           },
           "first_seen": "2026-08-28T18:38:41.921Z"
@@ -536,7 +536,7 @@
             "open_issues": 4,
             "owner": "dburr",
             "repo": "linux-ibeacon",
-            "stars": 170,
+            "stars": 171,
             "topics": []
           },
           "first_seen": "2026-08-28T18:38:41.921Z"
@@ -557,7 +557,7 @@
             "open_issues": 7,
             "owner": "adriancretu",
             "repo": "beacons-android",
-            "stars": 114,
+            "stars": 115,
             "topics": [
               "advertising",
               "android-library",
@@ -596,11 +596,11 @@
                 "id": 22342877,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T22:23:38Z",
-                "open_issues": 157,
+                "last_commit": "2026-12-19T16:29:58Z",
+                "open_issues": 155,
                 "owner": "AltBeacon",
                 "repo": "android-beacon-library",
-                "stars": 2914,
+                "stars": 2915,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:38:41.921Z"
@@ -618,10 +618,10 @@
                 "language": "Java",
                 "license": "Apache-2.0",
                 "last_commit": "2024-12-15T15:35:26Z",
-                "open_issues": 17,
+                "open_issues": 19,
                 "owner": "alt236",
                 "repo": "Bluetooth-LE-Library---Android",
-                "stars": 882,
+                "stars": 881,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:38:41.921Z"
@@ -765,7 +765,7 @@
             "id": 17801247,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-10-24T22:57:50Z",
+            "last_commit": "2026-12-05T18:26:43Z",
             "open_issues": 139,
             "owner": "petermetz",
             "repo": "cordova-plugin-ibeacon",
@@ -790,7 +790,7 @@
             "open_issues": 24,
             "owner": "jbeuckm",
             "repo": "TiBeacons",
-            "stars": 135,
+            "stars": 134,
             "topics": []
           },
           "first_seen": "2026-08-28T18:38:41.921Z"
@@ -817,7 +817,7 @@
             "open_issues": 2,
             "owner": "mttrb",
             "repo": "BeaconOSX",
-            "stars": 853,
+            "stars": 852,
             "topics": []
           },
           "first_seen": "2026-08-28T18:38:41.921Z"
@@ -838,7 +838,7 @@
             "open_issues": 4,
             "owner": "mlwelles",
             "repo": "BeaconScanner",
-            "stars": 516,
+            "stars": 515,
             "topics": []
           },
           "first_seen": "2026-08-28T18:38:41.921Z"
@@ -909,7 +909,7 @@
             "open_issues": 1,
             "owner": "dermike",
             "repo": "physical-web-scan-app",
-            "stars": 46,
+            "stars": 45,
             "topics": [
               "beacons",
               "bluetooth",
@@ -965,7 +965,7 @@
             "open_issues": 254,
             "owner": "noble",
             "repo": "noble",
-            "stars": 3451,
+            "stars": 3449,
             "topics": []
           },
           "first_seen": "2026-08-28T18:38:41.921Z"
@@ -986,7 +986,7 @@
             "open_issues": 102,
             "owner": "noble",
             "repo": "bleno",
-            "stars": 2133,
+            "stars": 2132,
             "topics": []
           },
           "first_seen": "2026-08-28T18:38:41.921Z"
@@ -1009,8 +1009,8 @@
             "id": 40302652,
             "language": "C#",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-11T10:27:10Z",
-            "open_issues": 14,
+            "last_commit": "2026-12-23T03:12:33Z",
+            "open_issues": 0,
             "owner": "andijakl",
             "repo": "universal-beacon",
             "stars": 213,
@@ -1042,7 +1042,7 @@
                 "open_issues": 7,
                 "owner": "WebBluetoothCG",
                 "repo": "demos",
-                "stars": 675,
+                "stars": 674,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:38:41.921Z"
@@ -1091,7 +1091,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T07:05:26.649Z",
+    "last_updated": "2027-01-02T13:33:15.843Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Bluetooth beacon software and tools.",

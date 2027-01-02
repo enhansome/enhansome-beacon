@@ -88,7 +88,7 @@ A curated list of awesome iBeacon and Eddystone Bluetooth beacon resources, open
 ## Swift
 
 * [iOS Eddystone Scanner Sample Application ](https://github.com/google/eddystone/tree/master/tools/ios-eddystone-scanner-sample) ⚠️ Archived
-* [iOS & OSX Bluetooth library for RxSwift](https://github.com/Polidea/RxBluetoothKit) ⭐ 1,434 | 🐛 56 | 🌐 Swift | 📅 2024-03-05
+* [iOS & OSX Bluetooth library for RxSwift](https://github.com/Polidea/RxBluetoothKit) ⭐ 1,433 | 🐛 56 | 🌐 Swift | 📅 2024-03-05
 * [HiBeacons](https://github.com/nicktoumpelis/HiBeacons) ⭐ 1,147 | 🐛 0 | 🌐 Swift | 📅 2020-10-19 A nice iBeacon demo app in Swift.
 * [JMCiBeaconManager](https://github.com/izotx/JMCBeaconManager) ⭐ 147 | 🐛 1 | 🌐 Swift | 📅 2016-08-11 - An iBeacon Manager class that is responsible for detecting beacons nearby.
 * [BeaconKit](https://github.com/igor-makarov/BeaconKit) ⭐ 27 | 🐛 0 | 🌐 Swift | 📅 2018-12-31 - Beacon detection framework using CoreBluetooth, supporting Eddystone-UID, Eddystone-URL, AltBeacon.
@@ -114,8 +114,8 @@ A curated list of awesome iBeacon and Eddystone Bluetooth beacon resources, open
 # Virtual Beacons
 
 * [Chrome App to advertise Eddystone packets](https://github.com/google/eddystone/tree/master/tools/eddystone-chrome-app-sample) ⚠️ Archived - uses [Eddystone Advertising Library](https://github.com/google/eddystone/tree/master/libraries/javascript/eddystone-advertising) ⚠️ Archived
-* [Linux iBeacon broadcaster](https://github.com/dburr/linux-ibeacon) ⭐ 170 | 🐛 4 | 🌐 Python | 📅 2016-09-29
-* [Android BLE advertising library](https://github.com/uriio/beacons-android) ⭐ 114 | 🐛 7 | 🌐 Java | 📅 2020-08-10
+* [Linux iBeacon broadcaster](https://github.com/dburr/linux-ibeacon) ⭐ 171 | 🐛 4 | 🌐 Python | 📅 2016-09-29
+* [Android BLE advertising library](https://github.com/uriio/beacons-android) ⭐ 115 | 🐛 7 | 🌐 Java | 📅 2020-08-10
 * [Beacon Toy - Android App to advertise as Eddystone](https://play.google.com/store/apps/details?id=net.alea.beaconsimulator)
 * [Locate by Radius Networks - Virtual iBeacon](https://itunes.apple.com/us/app/locate-beacon/id738709014?mt=8)
 * [Quick Beacon](https://itunes.apple.com/us/app/quick-beacon/id1303172948?mt=8)
@@ -124,8 +124,8 @@ A curated list of awesome iBeacon and Eddystone Bluetooth beacon resources, open
 
 ## Beacon Development
 
-* [Android beacon library based on AltBeacon.](https://github.com/AltBeacon/android-beacon-library) ⭐ 2,914 | 🐛 157 | 🌐 Java | 📅 2026-11-30 Use a custom beacon parser for iBeacon device compatibility.
-* [Bluetooth LE Library for Android](https://github.com/alt236/Bluetooth-LE-Library---Android) ⭐ 882 | 🐛 17 | 🌐 Java | 📅 2024-12-15
+* [Android beacon library based on AltBeacon.](https://github.com/AltBeacon/android-beacon-library) ⭐ 2,915 | 🐛 155 | 🌐 Java | 📅 2026-12-19 Use a custom beacon parser for iBeacon device compatibility.
+* [Bluetooth LE Library for Android](https://github.com/alt236/Bluetooth-LE-Library---Android) ⭐ 881 | 🐛 19 | 🌐 Java | 📅 2024-12-15
 * [BLE SDK for Android](https://github.com/RedBearLab/Android) ⭐ 194 | 🐛 10 | 🌐 Java | 📅 2017-02-28
 * [BeaconKeeper](https://github.com/m039/beacon-keeper) ⚠️ Archived The simple library for locating iBeacons in background
 * [iBeacon Scanner for Android](https://github.com/inthepocket/ibeacon-scanner-android) ⚠️ Archived, [Docs](https://github.com/inthepocket/ibeacon-scanner-android/wiki) ⚠️ Archived & [Blog post](http://developer.inthepocket.mobi/2016/11/24/ibeacon-scanner-android/)
@@ -151,17 +151,17 @@ A curated list of awesome iBeacon and Eddystone Bluetooth beacon resources, open
 
 # Cordova, Phonegap, Xamarin, Titanium
 
-* [Cordova iBeacon Plugin](https://github.com/petermetz/cordova-plugin-ibeacon) ⭐ 726 | 🐛 139 | 🌐 JavaScript | 📅 2026-10-24
-* [iBeacon advertising and scanning in a Titanium module](https://github.com/jbeuckm/TiBeacons) ⭐ 135 | 🐛 24 | 🌐 Objective-C | 📅 2016-09-19
+* [Cordova iBeacon Plugin](https://github.com/petermetz/cordova-plugin-ibeacon) ⭐ 726 | 🐛 139 | 🌐 JavaScript | 📅 2026-12-05
+* [iBeacon advertising and scanning in a Titanium module](https://github.com/jbeuckm/TiBeacons) ⭐ 134 | 🐛 24 | 🌐 Objective-C | 📅 2016-09-19
 * [Using iBeacon with Xamarin.iOS and Xamarin.Android](http://de.slideshare.net/glennthomasstephens/ibeacon-support)
 
 # OS X
 
-* [Beacon OSX](https://github.com/mttrb/BeaconOSX) ⭐ 853 | 🐛 2 | 🌐 Objective-C | 📅 2018-09-24 - Mavericks as an iBeacon
-* [iBeacon Scanning Utility App for OSX](https://github.com/mlwelles/BeaconScanner) ⭐ 516 | 🐛 4 | 🌐 Objective-C | 📅 2026-01-22
+* [Beacon OSX](https://github.com/mttrb/BeaconOSX) ⭐ 852 | 🐛 2 | 🌐 Objective-C | 📅 2018-09-24 - Mavericks as an iBeacon
+* [iBeacon Scanning Utility App for OSX](https://github.com/mlwelles/BeaconScanner) ⭐ 515 | 🐛 4 | 🌐 Objective-C | 📅 2026-01-22
 * [iBeacon Scanner - Scan for nearby iBeacons regardless of their UUID](https://github.com/liamnichols/iBeaconScanner) ⚠️ Archived
 * [Electron Slide Beacon](https://github.com/dermike/electron-slide-beacon) ⭐ 133 | 🐛 2 | 🌐 JavaScript | 📅 2018-03-27 - Share links from your Mac using this app to broadcast them as an Eddystone URL (Physical Web) bluetooth beacon.
-* [Electron Physical Web Scan](https://github.com/dermike/electron-physical-web-scan) ⭐ 46 | 🐛 1 | 🌐 JavaScript | 📅 2018-03-26 - Mac OSX desktop app to scan for Physical Web (Eddystone) bluetooth beacons
+* [Electron Physical Web Scan](https://github.com/dermike/electron-physical-web-scan) ⭐ 45 | 🐛 1 | 🌐 JavaScript | 📅 2018-03-26 - Mac OSX desktop app to scan for Physical Web (Eddystone) bluetooth beacons
 * [BeaconKit](https://github.com/igor-makarov/BeaconKit) ⭐ 27 | 🐛 0 | 🌐 Swift | 📅 2018-12-31 - Beacon detection framework ns Swift using CoreBluetooth, supporting Eddystone-UID, Eddystone-URL, AltBeacon, iBeacon.
 
 # Linux
@@ -176,7 +176,7 @@ A curated list of awesome iBeacon and Eddystone Bluetooth beacon resources, open
 
 # Windows
 
-* [Universal Bluetooth Beacon Library](https://github.com/andijakl/universal-beacon) ⭐ 213 | 🐛 14 | 🌐 C# | 📅 2026-11-11 - open source library and links to apps to talk to Eddystone and iBeacon beacons
+* [Universal Bluetooth Beacon Library](https://github.com/andijakl/universal-beacon) ⭐ 213 | 🐛 0 | 🌐 C# | 📅 2026-12-23 - open source library and links to apps to talk to Eddystone and iBeacon beacons
 
 # Bluetooth Low Energy
 
@@ -191,7 +191,7 @@ A curated list of awesome iBeacon and Eddystone Bluetooth beacon resources, open
 
 ## Web Bluetooth API
 
-* [Web Bluetooth Demos](https://github.com/WebBluetoothCG/demos) ⭐ 675 | 🐛 7 | 🌐 HTML | 📅 2024-04-19
+* [Web Bluetooth Demos](https://github.com/WebBluetoothCG/demos) ⭐ 674 | 🐛 7 | 🌐 HTML | 📅 2024-04-19
 * [Web Bluetooth Intro](https://dev.opera.com/articles/web-bluetooth-intro/) by Opera
 
 # Beacon Developer Kits & BLE Chips
@@ -225,4 +225,4 @@ To the extent possible under law, [Square Metrics GmbH](http://www.squaremetrics
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
